@@ -1,6 +1,6 @@
 # I am Raihan Sharif
-- 🔭 I’m currently working on front-end based web applications
-- 🌱 I’m currently learning modern full-stack tech and tools
+- 🔭 I’m currently working on full-stack web applications
+- 🌱 I’m currently learning modern tech's and tools
 - 👯 I’m looking to collaborate on AI-integrated / Full-stack Projects
 
 <br>
